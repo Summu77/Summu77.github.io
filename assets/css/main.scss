@@ -84,6 +84,16 @@
             background: #ffffff;
             object-fit: contain;
         }
+
+        img.paper-image-draftmind {
+            aspect-ratio: 1920 / 966;
+            padding: 0;
+        }
+
+        img.paper-image-holmes {
+            aspect-ratio: 1920 / 879;
+            padding: 0;
+        }
     }
     
     .paper-box-text{
@@ -216,6 +226,55 @@
     .education-card-logo.education-card-logo-whu {
         box-shadow: none;
         background: transparent;
+    }
+
+    .education-card-logo.education-card-logo-dual {
+        gap: 0;
+        padding: 0;
+        box-shadow: none;
+        background: transparent;
+
+        img {
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            background: transparent;
+        }
+
+        .education-logo-qiyuan {
+            max-width: 38px;
+            max-height: 19px;
+        }
+
+        .education-logo-divider {
+            flex: 0 0 1px;
+            width: 1px;
+            height: 30px;
+            margin: 0 6px;
+            background: #d5dae1;
+        }
+
+        .education-logo-thu {
+            max-width: 24px;
+            max-height: 24px;
+        }
+    }
+
+    .education-card-logo:has(.education-logo-alibaba) {
+        box-shadow: none;
+        background: transparent;
+
+        .education-logo-alibaba {
+            width: 78px;
+            height: auto;
+            max-height: 30px;
+            background: transparent;
+        }
+    }
+
+    .education-card-meta-sep {
+        margin: 0 0.45em;
+        color: #b6bcc6;
     }
 
     .education-card-body {
